@@ -8,6 +8,12 @@ You can begin with the current state rules and rollout plan:
 
 ➡️ [State Rule Rollout](https://github.com/JuIez/2466/wiki/State_Rule_Roleout)
 
+## Event Rules
+
+Brother in Arms / Kill Event rules can be found here:
+
+➡️ [Brother in Arms — Kill Event](https://github.com/JuIez/2466/wiki/Brother-in-Arms-—-Kill-Event)
+
 ## Current Rotations
 
 The current Fortress and Stronghold rotation can be found here:
