@@ -42,6 +42,34 @@
 
 ---
 
+## Anti-Stealing Rule — Forts & Strongholds
+
+Assigned Fortresses and Strongholds must be respected.
+
+If a Fortress or Stronghold is assigned through the official rotation or sign-up, no other alliance or player may take, rally, occupy, reinforce, or steal first capture from it.
+
+This rule applies to **all alliances and players**, including non-signatories.
+
+If stealing happens and clear proof is provided, the responsible players may be marked as rogue and punished.
+
+Valid proof includes:
+
+- Battle reports
+- Scout reports
+- Rally screenshots
+- Occupation screenshots
+
+Punishment may apply to:
+
+- The rally leader
+- Players who joined the initial stealing rally
+- Players who knowingly helped defend or hold the stolen structure
+- Leadership who had the power to stop it but allowed it
+
+Random uninvolved members should not be punished without proof.
+
+---
+
 ## Transparency
 
 This rotation is based on the visible Prep Week rankings at the time of writing.
