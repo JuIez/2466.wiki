@@ -30,22 +30,6 @@ per# Current Fortress Rotation
 | F12 | Speedups                                                                                                                                                                | ICE                                                                                  |
 
 
-| Fortress | Loot | Letzte Kontrolle |
-|---|---|---|
-| F1 | Adv. Teleport | WLF |
-| F2 | Hero Gear XP | ART |
-| F3 | Health Buff | ART |
-| F4 | Command Wild Mark | SNW |
-| F5 | Expedition Manual | SSS |
-| F6 | Speedups | ART |
-| F7 | Adv. Teleport | 10X |
-| F8 | Command Wild Mark | NO ONE |
-| F9 | Damage Buff | WLF |
-| F10 | Exploration Manual | WLF |
-| F11 | Command Wild Mark | ICE |
-| F12 | Speedups | ICE |
----
-
 ## Notes
 
 - This rotation is based on **Prep Week performance**.
