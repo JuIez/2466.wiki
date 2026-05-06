@@ -1,35 +1,49 @@
-# Current Fortress Rotation
+per# Current Fortress Rotation
 
-## Stronghold Rotation
+## Stronghold Rotation for Phase 4 of 8
 
 **Based on Prep Week ranking**
 
-| Stronghold | Assigned Alliance |
-|---|---|
-| SH1 | ICE |
-| SH2 | ice |
-| SH3 | wlf |
-| SH4 | WLF |
-
+| Stronghold | Loot | Assigned Alliance |
+|---|---|---|
+| SH1 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards | ICE |
+| SH2 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/07/item_icon_100081.png" width="22" alt="Fire Crystal"/> Fire Crystal | ice |
+| SH3 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest | ART |
+| SH4 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards | WLF |
 ---
 
-## ⚠️ Fortress Rotation — Prep Week ⚠️
+## ⚠️ Fortress Rotation for Phase 4 of 8 ⚠️
 
-| Fortress | Rule / Assigned Alliance |
-|---|---|
-| F1 | Free for all — all alliances |
-| F2 | Free for all — excluding Top 2 alliances |
-| F3 | Free for all — excluding alliances already assigned a Fortress during this rotation |
-| F4 | SNW |
-| F5 | ice |
-| F6 | ice |
-| F7 | wlf |
-| F8 | wlf |
-| F9 | WLF |
-| F10 | WLF |
-| F11 | ICE |
-| F12 | ICE |
+| Fortress | Loot                                                                                                                                                                    | Rule / Assigned Alliance                                                             |
+|---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| F1 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/advanced-teleport.png" width="22" alt="Adv. Teleport"/> Adv. Teleport        | WLF                                                                                  |
+| F2 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP               | Free for all — excluding alliances already assigned a Fortress during this rotation  |
+| F3 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff    | ART                                                                                  |
+| F4 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark | SNW                                                                                  |
+| F5 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP               | ice                                                                                  |
+| F6 | Speedups                                                                                                                                                                | ART                                                                                  |
+| F7 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/advanced-teleport.png" width="22" alt="Adv. Teleport"/> Adv. Teleport        | ART                                                                                  |
+| F8 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark | ice                                                                                  |
+| F9 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP               | WLF                                                                                  |
+| F10 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff    | WLF                                                                                  |
+| F11 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark | ICE                                                                                  |
+| F12 | Speedups                                                                                                                                                                | ICE                                                                                  |
 
+
+| Fortress | Loot | Letzte Kontrolle |
+|---|---|---|
+| F1 | Adv. Teleport | WLF |
+| F2 | Hero Gear XP | ART |
+| F3 | Health Buff | ART |
+| F4 | Command Wild Mark | SNW |
+| F5 | Expedition Manual | SSS |
+| F6 | Speedups | ART |
+| F7 | Adv. Teleport | 10X |
+| F8 | Command Wild Mark | NO ONE |
+| F9 | Damage Buff | WLF |
+| F10 | Exploration Manual | WLF |
+| F11 | Command Wild Mark | ICE |
+| F12 | Speedups | ICE |
 ---
 
 ## Notes
