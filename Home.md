@@ -18,6 +18,8 @@ Frostdragon Tyrant
 
 ➡️ [Frostdragon Tyrant Event](https://github.com/JuIez/2466/wiki/Frostdragon_Tyrant_Event)
 
+➡️ [Frostdragon Tyrant Event Battle Plan](https://github.com/JuIez/2466/wiki/Frostdragon_Tyrant_Event_Battle)
+
 ## Current Rotations
 
 The current Fortress and Stronghold rotation can be found here:
