@@ -268,16 +268,15 @@ Use the current rally joiner setup unless a lead gives different instructions.
 
 The following players are part of the current rally leader pool:
 
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* pK
+* FatMatt
+* Fishback Dagny
+* TrixieTheTyrant
+* LadyGaladriel
+* Nico
+
+# Gatherer Leader
+ * JustMe
 
 > This list should be adjusted before each FDT depending on activity, stats, availability, and event timing.
 

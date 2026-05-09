@@ -14,6 +14,10 @@ Brother in Arms / Kill Event rules can be found here:
 
 ➡️ [Brother in Arms — Kill Event](https://github.com/JuIez/2466/wiki/Brother-in-Arms-—-Kill-Event)
 
+Frostdragon Tyrant
+
+➡️ [Frostdragon Tyrant Event](https://github.com/JuIez/2466/wiki/Frostdragon_Tyrant_Event)
+
 ## Current Rotations
 
 The current Fortress and Stronghold rotation can be found here:
