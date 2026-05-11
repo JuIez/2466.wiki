@@ -21,15 +21,16 @@ That means introducing changes **in phases**, not all at once.
 * Improve planning
 * Prevent unnecessary conflict over sign-ups
 
-### **Possible additions**
+### **Additions**
 
-* A simple pre-registration process for Fortresses and Strongholds
-* Clear deadlines for claims or confirmations
-* A limited number of reservation opportunities based on alliance standing from last prep phase criteria, while keeping the remaining slots open and flexible
+* A pre-registration process for Fortresses and Strongholds
+* Clear deadlines for claims and confirmations
+* A limited number of reservation slots based on alliance standing from the last Prep Week, while keeping the remaining slots open and flexible for the whole state
+* Minister of Defense and Minister of Strategy will be reserved for Rally Leaders during major state events, including Bear Trap and Foundry
 
 ### **Important clarification**
 
-The reservation-based system should apply **during the SvS Prep Week**.
+The reservation-based system should apply **during the SvS Prep Week**, the Ministers always.
 
 ### **Important note**
 
