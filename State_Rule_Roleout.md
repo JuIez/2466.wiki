@@ -64,6 +64,9 @@ Do not contest structures held or occupied by signing alliances.
 - WLF and ICE reserve the right to "secure" strategic structures if the current holder is deemed inactive or unable to defend them.
 - Academies hold structures solely on behalf of their main alliance.
 
+○ Facilities
+- Facilities are all FFA, but do not hold more then 1 of each typ
+
 ○ AUTONOMY & HIERARCHY
 No recruiting from signing alliances. WC invites are allowed.
 - Respect the established leadership hierarchy; do not attempt to destabilize the governing alliances.
