@@ -1,6 +1,6 @@
 per# Current Fortress Rotation
 
-## Stronghold Rotation for Phase 4 of 8
+## Stronghold Rotation for Phase 5 of 8
 
 **Based on Prep Week ranking**
 
@@ -12,7 +12,7 @@ per# Current Fortress Rotation
 | SH4 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest       | WLF |
 ---
 
-## ⚠️ Fortress Rotation for Phase 4 of 8 ⚠️
+## ⚠️ Fortress Rotation for Phase 5 of 8 ⚠️
 
 | Fortress | Loot                                                                                                                                                                    | Rule / Assigned Alliance                                                            |
 |---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
