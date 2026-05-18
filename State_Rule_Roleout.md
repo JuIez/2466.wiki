@@ -13,33 +13,23 @@ That means introducing changes **in phases**, not all at once.
 -----------------------------------
 
 
-## **Phase 2 — Introduce Prep Phase / Pre-Registration Order**
+## **Phase 3 — Finalize Council Process**
 
-### **Purpose**
+### **Focus**
 
-* Reduce confusion
-* Improve planning
-* Prevent unnecessary conflict over sign-ups
+After the state has settled into its new baseline, formalize the decision-making process.
 
-### **Additions**
+### **This includes**
 
-* A pre-registration process for Fortresses and Strongholds
-* Clear deadlines for claims and confirmations
-* A limited number of reservation slots based on alliance standing from the last Prep Week, while keeping the remaining slots open and flexible for the whole state
-* Minister of Defense and Minister of Strategy will be reserved for Rally Leaders during major state events, including Bear Trap and Foundry
-
-### **Important clarification**
-
-The reservation-based system should apply **during the SvS Prep Week**, the Ministers always.
-
-### **Important note**
-
-This should begin as a **trial system**, not a permanent rigid framework.
+* Defining who is part of the Council
+* Confirming the official voting format/template
+* Applying the **72-hour discussion + 24-hour voting** process consistently
+* Clarifying which decisions require majority approval and which require full agreement from affected alliances
 
 ### **Goal of this phase**
 
-* Add planning and predictability
-* Keep flexibility while the system is still being tested
+* Make state decisions more structured and legitimate
+* Reduce confusion, informal power struggles, and reactionary rule changes
 
 -----------------------------------
 
@@ -81,3 +71,8 @@ Be respectful regardless of alliance or rank.
 Raise violations with the offending alliance's leadership first.
 - No response in 24h or no resolution in 48h → escalate to the Council Group.
 - The current State President serves as the tiebreaker. The President holds Veto power over decisions deemed harmful to State stability.
+
+○ DECISIONS & AMENDMENTS
+Rule changes and state decisions are discussed by the Council in the shared chat - council will be decided on at an later date.
+- 72h open discussion → 24h voting window - using the official Template for Votes
+- Major changes require a majority. Exceptions require agreement from all affected alliances.
