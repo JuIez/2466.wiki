@@ -1,16 +1,34 @@
 per# Current Fortress Rotation
 
-## Stronghold Rotation for Phase 5 of 8
+## Stronghold Rotation for Phase 6 of 8
 
 **Based on Prep Week ranking**
 
-| Stronghold | Loot                                                                                                                                                                   | Assigned Alliance |
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| SH1 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards                      | ICE |
-| SH2 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/07/item_icon_100081.png" width="22" alt="Fire Crystal"/> Fire Crystal          | ice |
-| SH3 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15120656/item_icon_510001.png" width="22" alt="Hero Gear Chest"/> Hero Gear Chest | ART |
-| SH4 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest       | WLF |
+| Stronghold | Loot                                                                                                                                                                         | Assigned Alliance |
+|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| SH1        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest             | ICE               |
+| SH2        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards                            | ice               |
+| SH3        | <img src="httpSs://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/07/item_icon_100081.png" width="22" alt="Fire Crystal"/> Fire Crystal               | ART               |
+| SH4        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15120656/item_icon_510001.png" width="22" alt="Hero Gear Chest"/> Hero Gear Chest | WLF               |
 ---
+
+## ⚠️ Fortress Rotation for Phase 6 of 8 ⚠️
+
+| Fortress | Loot                                                                                                                                                                         | Rule / Assigned Alliance                                                            |
+|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| F1       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff         | WLF                                                                                 |
+| F2       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | Free for all — excluding alliances already assigned a Fortress during this rotation |
+| F3       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | SNW                                                                                 |
+| F4       | Speedups                                                                                                                                                                     | ART                                                                                 |
+| F5       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff         | ice                                                                                 |
+| F6       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | ART                                                                                 |
+| F7       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ART                                                                                 |
+| F8       | Speedups                                                                                                                                                                     | WLF                                                                                 |
+| F9       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075039/item_icon_301700.png" width="22" alt="Deployment Buff"/> Deployment Buff | ice                                                                                 |
+| F10      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | WLF                                                                                 |
+| F11      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ICE                                                                                 |
+| F12      | Speedups                                                                                                                                                                     | ICE                                                                                 |
+
 
 ## ⚠️ Fortress Rotation for Phase 5 of 8 ⚠️
 
@@ -28,6 +46,7 @@ per# Current Fortress Rotation
 | F10 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP               | WLF                                                                                 |
 | F11 | Speedups                                                                                                                                                                | ICE                                                                                 |
 | F12 | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/advanced-teleport.png" width="22" alt="Adv. Teleport"/> Adv. Teleport        | ICE                                                                                 |
+
 
 ## Notes
 
@@ -79,5 +98,8 @@ The purpose of this system is to give alliances more motivation to save resource
 
 <img height="800" alt="Prep Week Ranking Screenshot 7 to 10" src="https://github.com/user-attachments/assets/876487de-3a84-4987-add7-6369bb594a3c" />
 
-<!-- <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff -->
-<!-- <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff -->
+<!--
+<img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff
+<img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff
+<img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075039/item_icon_301700.png" width="22" alt="Deployment Buff"/> Deployment Buff
+-->
