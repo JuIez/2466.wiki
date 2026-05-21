@@ -21,3 +21,5 @@
 7. If either team gives up or can no longer accumulate 2:30h castle time, the battle is over and no more double, triple, or quad rallies can be called on the Center. Turrets remain FFA.
 8. Always be respectful in WC.
 9. NO attacks in the Red Zone at all.
+
+![img.png](img-svs-2486.png)
