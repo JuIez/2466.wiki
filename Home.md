@@ -7,6 +7,7 @@ This wiki will serve as the central place for important information, rules, and 
 You can begin with the current state rules and rollout plan:
 
 ➡️ [State Rule Rollout](https://github.com/JuIez/2466/wiki/State_Rule_Roleout)
+➡️ [State vs State Rules](https://github.com/JuIez/2466/wiki/State_vs_State_Rules)
 
 ## Current Rotations and Reservations
 
@@ -19,6 +20,10 @@ Prep Phase slot reservations can be found here:
 ➡️ [Prep Phase Slot Reservations](https://github.com/JuIez/2466/wiki/Prep_Phase_Slot_Reservations)
 
 ## Event Rules
+
+State vs State Rules:
+
+➡️ [State vs State Rules](https://github.com/JuIez/2466/wiki/State_vs_State_Rules)
 
 Brother in Arms / Kill Event rules can be found here:
 
