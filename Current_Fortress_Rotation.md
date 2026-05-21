@@ -34,6 +34,7 @@ per# Current Fortress Rotation
 - This rotation is based on **Prep Week performance**.
 - Alliances already assigned a Fortress in this rotation are excluded from **F3**.
 - The goal is to keep the distribution fair, active, and based on current state performance.
+- Buffs should be prioritized for Rally Leaders who support the whole state, rather than players who do not lead rallies.
 - Prep Week performance matters because it reflects active contribution to the state.
 - The rotation will be reviewed and adjusted after each Prep Week.
 
