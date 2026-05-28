@@ -1,33 +1,33 @@
 per# Current Fortress Rotation
 
-## Stronghold Rotation for Phase 6 of 8
+## Stronghold Rotation for Phase 7 of 8
 
 **Based on Prep Week ranking**
 
 | Stronghold | Loot                                                                                                                                                                         | Assigned Alliance |
 |------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| SH1        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest             | ICE               |
-| SH2        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards                            | ice               |
+| SH1        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15120656/item_icon_510001.png" width="22" alt="Hero Gear Chest"/> Hero Gear Chest | ICE               |
+| SH2        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15122834/item_icon_510019.png" width="22" alt="Pet Chest"/> Pet Chest             | ice               |
 | SH3        | <img src="httpSs://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/07/item_icon_100081.png" width="22" alt="Fire Crystal"/> Fire Crystal               | ART               |
-| SH4        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/15120656/item_icon_510001.png" width="22" alt="Hero Gear Chest"/> Hero Gear Chest | WLF               |
+| SH4        | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/item_icon_500220.png" width="22" alt="Shards"/> Shards                            | WLF               |
 ---
 
-## ⚠️ Fortress Rotation for Phase 6 of 8 ⚠️
+## ⚠️ Fortress Rotation for Phase 7 of 8 ⚠️
 
 | Fortress | Loot                                                                                                                                                                         | Rule / Assigned Alliance                                                            |
 |----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| F1       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff         | WLF                                                                                 |
-| F2       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | Free for all — excluding alliances already assigned a Fortress during this rotation |
-| F3       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | SNW                                                                                 |
-| F4       | Speedups                                                                                                                                                                     | ART                                                                                 |
-| F5       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff         | ART                                                                                 |
-| F6       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | ice                                                                                 |
-| F7       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ART                                                                                 |
-| F8       | Speedups                                                                                                                                                                     | WLF                                                                                 |
-| F9       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075039/item_icon_301700.png" width="22" alt="Deployment Buff"/> Deployment Buff | ICE                                                                                 |
-| F10      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | WLF                                                                                 |
-| F11      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ICE                                                                                 |
-| F12      | Speedups                                                                                                                                                                     | ICE                                                                                 |
+| F1       | Speedups         | KeN                                                                                 |
+| F2       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075036/item_icon_301400.png" width="22" alt="Health Buff"/> Health Buff         | WLF                                                                                 |
+| F3       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | SNW  |
+| F4       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ART                                                                                 |
+| F5       | Speedups                                                                                                                                                                     | ART                                                                                 |
+| F6       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075033/item_icon_301100.png" width="22" alt="Damage Buff"/> Damage Buff         | ART                                                                                 |
+| F7       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | ice                                                                                 |
+| F8       | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | WLF                                                                                 |
+| F9       | Speedups                                                                                                                                                                     | WLF                                                                                 |
+| F10      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/06/18075039/item_icon_301700.png" width="22" alt="Deployment Buff"/> Deployment Buff | ICE                                                                                 |
+| F11      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/11/item_icon_600046.png" width="22" alt="Command Wild Mark"/> Command Wild Mark      | ICE                                                                                 |
+| F12      | <img src="https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2023/05/XP-Component.png" width="22" alt="Hero Gear XP"/> Hero Gear XP                    | ICE                                                                                 |
 
 ## Notes
 
